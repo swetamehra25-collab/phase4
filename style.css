@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* Hide Radio Buttons */
+input[type="radio"] {
+  display: none;
+}
+
+/* Page Base */
+.page {
+  position: absolute;
+  width: 90%;
+  max-width: 600px;
+  padding: 40px;
+  border-radius: 25px;
+  backdrop-filter: blur(15px);
+  background: rgba(255,255,255,0.15);
+  text-align: center;
+
+  max-height: 85vh;     /* 🔥 IMPORTANT */
+  overflow-y: auto;     /* 🔥 SCROLL ENABLE */
+
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(30px);
+  transition: 0.5s ease;
+}
+
+/* Show Pages */
+#home:checked ~ .home,
+#menu:checked ~ .menu,
+#ask:checked ~ .feature-page:nth-of-type(3),
+#summary:checked ~ .feature-page:nth-of-type(4),
+#idea:checked ~ .feature-page:nth-of-type(5),
+#define:checked ~ .feature-page:nth-of-type(6) {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* Cards */
+.big-card {
+  cursor: pointer;
+}
+
+.big-card:hover {
+  transform: scale(1.05);
+}
+
+.feature-card {
+  display: block;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(255,255,255,0.2);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  background: rgba(255,255,255,0.35);
+  transform: scale(1.05);
+}
+
+/* Inputs */
+input[type="text"], textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  margin: 10px 0;
+  outline: none;
+}
+
+textarea {
+  height: 80px;
+  resize: none;
+}
+
+/* Button */
+button {
+  padding: 8px 20px;
+  border-radius: 20px;
+  border: none;
+  background: linear-gradient(45deg, #ff6ec4, #7873f5);
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Back Button */
+.back-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 8px 15px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.25);
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: rgba(255,255,255,0.4);
+}
+
+/* 🔥 OUTPUT FIX */
+.output {
+  margin-top: 10px;
+  min-height: 40px;
+  max-height: 200px;       /* 🔥 LIMIT */
+  overflow-y: auto;        /* 🔥 SCROLL */
+  padding: 10px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 12px;
+
+  white-space: pre-wrap;   /* 🔥 LINE BREAK */
+  word-wrap: break-word;
+}
+
+/* Scrollbar */
+.page::-webkit-scrollbar,
+.output::-webkit-scrollbar {
+  width: 5px;
+}

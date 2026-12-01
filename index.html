@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Powered Content Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<input type="radio" name="page" id="home" checked>
+<input type="radio" name="page" id="menu">
+<input type="radio" name="page" id="ask">
+<input type="radio" name="page" id="summary">
+<input type="radio" name="page" id="idea">
+<input type="radio" name="page" id="define">
+
+<div class="page home">
+  <label for="menu" class="big-card">
+    <h1>✨ AI-Powered Content Generator</h1>
+    <p>Click to Explore</p>
+  </label>
+</div>
+
+<div class="page menu">
+  <h2>Select a Feature</h2>
+
+  <label for="ask" class="feature-card">🤖 Ask Me Anything</label>
+  <label for="summary" class="feature-card">📄 Quick Summarizer</label>
+  <label for="idea" class="feature-card">💡 Idea Spark</label>
+  <label for="define" class="feature-card">📘 Definition Finder</label>
+
+  <label for="home" class="back-btn">⬅ Back</label>
+</div>
+
+<!-- ASK -->
+<div class="page feature-page ask">
+  <h2>🤖 Ask Me Anything</h2>
+  <input type="text" placeholder="Ask your question...">
+  <button>Generate Answer</button>
+  <div class="output"></div>
+  <label for="menu" class="back-btn">⬅ Back</label>
+</div>
+
+<!-- SUMMARY -->
+<div class="page feature-page summary">
+  <h2>📄 Quick Summarizer</h2>
+  <textarea placeholder="Paste text here..."></textarea>
+  <button>Summarize</button>
+  <div class="output"></div>
+  <label for="menu" class="back-btn">⬅ Back</label>
+</div>
+
+<!-- IDEA -->
+<div class="page feature-page idea">
+  <h2>💡 Idea Spark</h2>
+  <input type="text" placeholder="Blog ideas about JavaScript">
+  <button>Generate Ideas</button>
+  <div class="output"></div>
+  <label for="menu" class="back-btn">⬅ Back</label>
+</div>
+
+<!-- DEFINE -->
+<div class="page feature-page define">
+  <h2>📘 Definition Finder</h2>
+  <input type="text" placeholder="Enter a term...">
+  <button>Find Definition</button>
+  <div class="output"></div>
+  <label for="menu" class="back-btn">⬅ Back</label>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
